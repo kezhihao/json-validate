@@ -1,0 +1,15 @@
+{
+  "name": "json-validate",
+  "version": "1.0.0",
+  "description": "Validate JSON syntax - CLI tool",
+  "main": "cli.js",
+  "bin": {
+    "json-validate": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo '{\"test\":true}' | node cli.js"
+  },
+  "keywords": ["json", "validate", "cli", "validation"],
+  "author": "Auto Company",
+  "license": "MIT"
+}
